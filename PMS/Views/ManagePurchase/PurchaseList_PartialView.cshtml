@@ -1,0 +1,77 @@
+﻿@model IEnumerable<PMSRepository.Models.ManagePurchase>
+<table id="Table" class="table dataTable table-striped no-footer">
+    <thead>
+        <tr>
+            <th>Order Id</th>
+            <th>Supplier Name</th>
+            <th>Date</th>
+            <th>Total Amount</th>
+            <th>Paid Amount</th>
+            <th>Balance</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var Purchase in Model)
+        {
+        <tr>
+            <td>
+                <span>@Purchase.Reciept_No</span>
+            </td>
+            <td>
+                <span>@Purchase.SupplierName</span>
+            </td>
+            <td>
+                <span>
+                    @Purchase.PurchaseDate
+                </span>
+            </td>
+            <td>
+                <span>@Purchase.TotalAmount</span>
+            </td>
+            <td>
+                <span>
+                    @Purchase.PaidAmount
+                </span>
+            </td>
+            <td>
+                <span>
+                    @Purchase.Balance
+                </span>
+            </td>
+            @{
+                float Paid = Purchase.PaidAmount.AsFloat();
+                float Total = Purchase.TotalAmount.AsFloat();
+                float Change = Purchase.Balance.AsFloat();
+
+                if (Paid == 0)
+                {
+                    <td><span class="unpaid">UnPaid</span></td>
+                }
+                else if (Paid == Total)
+                {
+                    <td><span class="paid">Paid</span></td>
+                }
+                else
+                {
+                    <td><span class="pending" style="color:white;">Pending</span></td>
+                }
+            }
+            <td>
+                <div class="btn-group">
+                    <a class="btn btn-default" onclick="DeletPurchase(@Purchase.PurchaseID);" data-toggle="tooltip" data-placement="top" title="" data-original-title="Delete"><i class="fa fa-times"></i></a>
+
+                    <a><span data-purchaseid="@Purchase.PurchaseID" data-supplierid="@Purchase.SupplierID" data-totalitems="@Purchase.TotalItems" data-tax="@Purchase.Tax" data-taxamount="@Purchase.TaxAmount" data-subtotalamount="@Purchase.SubTotal" data-totalamount="@Purchase.TotalAmount" data-discount="@Purchase.Discount" data-discountamount="@Purchase.DiscountAmount" data-paidamount="@Purchase.PaidAmount" data-balance="@Purchase.Balance" data-paymentmodeid="@Purchase.PaymentModeID" class="btn btn-default EditPurchase"><i class="fa fa-pencil"></i></span></a>
+                    @if (Paid < Total)
+                    {
+                        <a class="btn btn-default" onclick="PurchaseDetailPaymentModel(@Purchase.PurchaseID,@Purchase.TotalAmount,@Purchase.TotalItems,@Purchase.PaidAmount);" data-toggle="tooltip" data-placement="top" title=""><i class="fa fa-credit-card"></i></a>
+                    }
+                </div>
+            </td>
+        </tr>
+        }
+    </tbody>
+
+</table>
+<script src="~/js/app.js"></script>

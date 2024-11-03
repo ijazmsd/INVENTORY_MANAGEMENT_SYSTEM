@@ -1,0 +1,82 @@
+﻿@model List<PMSRepository.Models.ManagePurchaseDetail>
+<style>
+
+    #TablePurchaseCart tbody {
+        display: block;
+        scroll-behavior: auto;
+        height: 267px;
+        overflow-y: scroll;
+    }
+    #TablePurchaseCart thead {
+        display: block;
+    }
+    #TablePurchaseCart th {
+        width: 146px;
+    }
+    #TablePurchaseCart td {
+        width: 146px;
+    }
+    .removerow td {
+    width: 100vw !important;
+    }
+</style>
+<table id="TablePurchaseCart" class="TablePurchaseCart table table-striped no-footer">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Purchase Price</th>
+            <th>Sale Price</th>
+            <th>Quantity</th>
+            <th>Bonus</th>
+           @*<th>Discount(%)</th>*@
+            <th>Net Total</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.Count == 0)
+        {
+            <tr class="odd removerow">
+                <td valign="top" colspan="7" class="dataTables_empty">No data available in table</td>
+            </tr>
+        }
+        else
+        {
+            foreach (var PurchaseDetail in Model)
+            {
+            <tr class="bg-info" data-purchasedetailid="@PurchaseDetail.PurchaseDetailID" data-product_name="@PurchaseDetail.ProductName" data-productid="@PurchaseDetail.ProductID" data-bonus="@PurchaseDetail.Bonus" data-saleprice="@PurchaseDetail.SalePrice" data-purchaseprice="@PurchaseDetail.PurchasePrice">
+                <td>
+                    <span>@PurchaseDetail.ProductName</span>
+                </td>
+                <td>
+                    <span>@PurchaseDetail.PurchasePrice</span>
+                </td>
+                <td>
+                    <span>@PurchaseDetail.SalePrice</span>
+                </td>
+                <td>
+                    <span id="txtPurchaseDetailQuantity" class="Quantity">
+                        @PurchaseDetail.Quantity
+                    </span>
+                </td>
+                <td>
+                    <span id="txtPurchaseDetailBonus" class="Bonus">
+                        @PurchaseDetail.Bonus
+                    </span>
+                </td>
+                @*<td>
+                    <span class="DiscountInPercentage">
+                        @PurchaseDetail.DiscountInPercentage
+                    </span>
+                </td>*@
+                <td><span class="subtotal NetTotal">@PurchaseDetail.NetTotal</span></td>
+                <td>
+                    <a href="javascript:void(0)">
+                        <span class="expencespan RemovePurchaseDetailRow" data-purchasedetailid="@PurchaseDetail.PurchaseDetailID">Delete</span>
+                    </a>
+                </td>
+            </tr>
+            }
+        }
+    </tbody>
+</table>

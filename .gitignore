@@ -1,0 +1,13 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/INVENTORYMANAGEMENTSYSTEM/config
+/.vs/INVENTORYMANAGEMENTSYSTEM/FileContentIndex
+/.vs/INVENTORYMANAGEMENTSYSTEM/v17
+/.vs
+/packages/bootstrap.3.3.7/bootstrap.3.3.7.nupkg
+/packages/Microsoft.AspNet.Mvc.5.2.4/lib/net45
+/packages/Microsoft.AspNet.WebPages.3.2.4/lib/net45
+/packages/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0/content/net45
+/packages/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0/content/net46

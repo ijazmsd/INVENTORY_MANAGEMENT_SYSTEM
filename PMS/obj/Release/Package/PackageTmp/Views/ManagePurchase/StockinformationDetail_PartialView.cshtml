@@ -1,0 +1,81 @@
+﻿
+<table id="Table" class="table dataTable table-striped no-footer">
+    <thead>
+        <tr>
+            <th>ProductID</th>
+            <th>Product Name</th>
+            <th>Company Name</th>
+            <th>Total Quantity</th>
+            <th>Sale Quantity</th>
+            <th>Remaining Stock</th>
+            @*<th>Discount(%)</th>*@
+            @*<th>Total Stock Price</th>*@
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.Count == 0)
+        {
+            <tr class="odd removerow">
+                <td valign="top" colspan="7" class="dataTables_empty">No data available in table</td>
+            </tr>
+        }
+        else
+        {
+            foreach (var PurchaseDetail in Model)
+            {
+                <tr data-product_name="@PurchaseDetail.ProductName" data-productid="@PurchaseDetail.ProductID" data-CompanyName="@PurchaseDetail.CompanyName" data-TotalQuantity="@PurchaseDetail.TotalQuantity" data-SaleQuantity="@PurchaseDetail.SaleQuantity" data-RemaingQuantity="@PurchaseDetail.RemainingStock">
+                    <td>
+                        <span>@PurchaseDetail.ProductID</span>
+                    </td>
+                    <td>
+                        <span>@PurchaseDetail.ProductName</span>
+                    </td>
+                    <td>
+                        <span>@PurchaseDetail.CompanyName</span>
+                    </td>
+                    @if (PurchaseDetail.TotalQuantity==0)
+                    {
+
+                        <td><span class="unpaid">Plz add Stock</span></td>
+
+                    }
+                    else
+                    {
+                        <td>
+
+                            <span>@PurchaseDetail.TotalQuantity</span>
+                        </td>
+
+                    }
+
+                    <td>
+                        <span id="txtPurchaseDetailQuantity" class="Quantity">
+                            @PurchaseDetail.SaleQuantity
+                        </span>
+                    </td>
+                    <td>
+                        <span id="txtPurchaseDetailBonus" class="Bonus">
+                            @PurchaseDetail.RemainingStock
+                        </span>
+                    </td>
+                    @*<td>
+                            <span class="DiscountInPercentage">
+                                @PurchaseDetail.DiscountInPercentage
+                            </span>
+                        </td>*@
+                    @*<td><span class="subtotal NetTotal">@PurchaseDetail.NetTotal</span></td>*@
+                    <td>
+                        <div class="btn-group">
+                            <a class="btn btn-default" onclick="DeletPurchase(@PurchaseDetail.ProductID);" data-toggle="tooltip" data-placement="top" title="" data-original-title="Delete"><i class="fa fa-times"></i></a>
+
+
+                        </div>
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>
+<script src="~/js/app.js"></script>
+

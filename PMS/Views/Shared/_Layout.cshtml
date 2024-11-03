@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PMS</title>
+    @Styles.Render("~/All/css")
+    <script src="~/js/jquery-2.2.2.min.js"></script>
+    <script src="~/js/select2.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="#">
+                    <img src="~/img/logo.jpg" alt="logo" style='max-height: 45px; max-width: 200px'>
+                </a>
+            </div>
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav">
+                    @{
+                        List<string> MyRoleMenu = new List<string>();
+
+                        if (Session["rolebase"] != null)
+                        {
+                            MyRoleMenu = new List<string>((List<string>)Session["rolebase"]);
+                        }
+                    }
+                    @if (@MyRoleMenu.Contains("1"))
+                    {
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManagePOS")"><i class="fa fa-credit-card"></i> POS</a></li>
+
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle flat-box" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"><i class="fa fa-users"></i> People <span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li class="flat-box"><a href="@Url.Action("Index", "ManageSupplier")"><i class="fa fa-user"></i>Supplier</a></li>
+                                @*<li class="flat-box"><a href="@Url.Action("Index", "ManageDeliveryBoy")"><i class="fa fa-truck"></i> Customers</a></li>*@
+                            </ul>
+                        </li>
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManageUser")"><i class="fa fa-users"></i> User</a></li>
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManageProduct")"><i class="fa fa-archive"></i> Product</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle flat-box" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"><i class="fa fa-bookmark"></i> Categories <span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li class="flat-box"><a href="@Url.Action("Index", "ManageCategory")"><i class="fa fa-archive"></i> Category</a></li>
+                                <li class="flat-box"><a href="@Url.Action("Index", "ManageCompanies")"><i class="fa fa-usd"></i> Manage Company</a></li>
+                                @*<li class="flat-box"><a href="@Url.Action("Index", "ManageExpenseHead")"><i class="fa fa-usd"></i> Expense Head</a></li>
+                                    <li class="flat-box"><a href="@Url.Action("Index", "ManageExpenseName")"><i class="fa fa-archive"></i> Expense Name</a></li>*@
+                            </ul>
+                        </li>
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManagePurchase")"><i class="fa fa-credit-card"></i> Purchase</a></li>
+
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManageReport")"><i class="fa fa-line-chart"></i> Reports</a></li>
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManageSale")"><i class="fa fa-ticket"></i> Sales</a></li>
+                        @*<li class="flat-box"><a href="@Url.Action("Index", "ManageExpense")"><i class="fa fa-usd"></i> Expense</a></li>*@
+                    }
+                    @if (@MyRoleMenu.Contains("2"))
+                    {
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManagePOS")"><i class="fa fa-credit-card"></i> POS</a></li>
+
+                    }
+                    @*<li class="flat-box"><a href="@Url.Action("Index", "ManagePOS")"><i class="fa fa-credit-card"></i> POS</a></li>*@
+                    @*<li class="flat-box"><a href="@Url.Action("Index", "ManageProduct")"><i class="fa fa-archive"></i> Product</a></li>*@
+                    @*<li class="dropdown">
+                            <a href="#" class="dropdown-toggle flat-box" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"><i class="fa fa-users"></i> People <span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li class="flat-box"><a href="@Url.Action("Index", "ManageSupplier")"><i class="fa fa-user"></i>Supplier</a></li>
+                                <li class="flat-box"><a href="@Url.Action("Index", "ManageDeliveryBoy")"><i class="fa fa-truck"></i> Customers</a></li>
+                            </ul>
+                        </li>*@
+                    @*<li class="flat-box"><a href="@Url.Action("Index", "ManageSale")"><i class="fa fa-ticket"></i> Sales</a></li>
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManageExpense")"><i class="fa fa-usd"></i> Expense</a></li>*@
+                    @*<li class="flat-box"><a href="@Url.Action("Index", "ManageUser")"><i class="fa fa-users"></i> User</a></li>*@
+                    @*<li class="dropdown">
+                            <a href="#" class="dropdown-toggle flat-box" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"><i class="fa fa-bookmark"></i> Categories <span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li class="flat-box"><a href="@Url.Action("Index", "ManageCategory")"><i class="fa fa-archive"></i> Category</a></li>
+                                <li class="flat-box"><a href="@Url.Action("Index", "ManageCompanies")"><i class="fa fa-usd"></i> Manage Company</a></li>
+                                <li class="flat-box"><a href="@Url.Action("Index", "ManageExpenseHead")"><i class="fa fa-usd"></i> Expense Head</a></li>
+                                <li class="flat-box"><a href="@Url.Action("Index", "ManageExpenseName")"><i class="fa fa-archive"></i> Expense Name</a></li>
+                            </ul>
+                        </li>*@
+                    @*<li class="flat-box"><a href="@Url.Action("Index", "ManagePurchase")"><i class="fa fa-credit-card"></i> Purchase</a></li>
+
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManageReport")"><i class="fa fa-line-chart"></i> Reports</a></li>*@
+                </ul>
+                <ul class="nav navbar-nav navbar-right">
+                    <li class="flat-box"><a href="#" onclick="Logout();" title="Logout"><i class="fa fa-sign-out fa-lg"></i></a></li>
+                </ul>
+            </div>
+            <div class="lds-css ng-scope" id="loading-image">
+                <div class="lds-double-ring ">
+                    <div>
+                    </div>
+                    <div>
+                    </div>
+                </div>
+                <div class="overlay"></div>
+            </div>
+            <div id="loadingimg"></div>
+        </div>
+        <!-- /.container -->
+    </nav>
+    <!-- Page Content -->
+    <!-- Page Content -->
+    @RenderBody();
+    <!-- /.container -->
+    @Scripts.Render("~/All/js")
+    <script src="~/CustomJS/Admin.js"></script>
+    @RenderSection("scripts", required: false)
+</body>
+</html>

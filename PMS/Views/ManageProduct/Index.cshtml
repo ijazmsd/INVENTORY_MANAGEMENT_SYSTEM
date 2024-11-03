@@ -1,0 +1,132 @@
+﻿@model PMSRepository.Models.DropDowns
+@{
+    ViewBag.Title = "Index";
+    
+}
+
+<!-- Page Content -->
+<div class="container">
+    <div id="ProductDetail_PartialView"></div>
+    <!-- Button trigger modal -->
+    <button type="button" class="btn btn-add btn-lg" data-toggle="modal" data-target="#AddProduct">
+        Add Product
+    </button>
+</div>
+<!-- /.container -->
+<!-- Modal -->
+<div class="modal fade" id="AddProduct" role="dialog">
+  
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Add Product</h4>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <input type="hidden" class="form-control" id="txtProductID">
+                    <label>Product Name</label>
+                    <input type="text" class="form-control" id="txtproductname" placeholder="Product Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Select Company</label>
+                    @Html.DropDownList("ddlcompany", new SelectList(Model.GetCompany(), "CompanyId", "Name"), "Select Company", new { @class = "form-control" })
+                </div>
+                <div class="form-group">
+                    <label>Select Category</label>
+                    @Html.DropDownList("ddlcategory", new SelectList(Model.GetCategory(), "CategoryID", "CategoryName"), "Select Category", new { @class = "form-control" })
+                </div>
+                @*<div class="form-group">
+            <label>Select Product</label>
+            @Html.DropDownList("ddlcategory", new SelectList(Model.GetProductdropdwon(), "ProductID", "ProductName"), "Select Product", new { @class = "form-control" })
+        </div>*@
+                @*<div class="form-group">
+            <label> Quantity</label>
+            <input type="number" class="form-control" id="txtalertquantity" placeholder="Enter  Quantity" required>
+        </div>*@
+                <div class="form-group">
+                    <label>Upload Image</label>
+                    <input type="file" class="form-control file" id="file">
+                    <input type="hidden" class="form-control file" id="txtimagename">
+                </div>
+                <div class="btn-group white" data-toggle="buttons">
+                    <p class="help-block">Choose color to Display in POS.</p>
+                    <label class="btn color01">
+                        <input type="radio" name="color" id="option1" value="color01" autocomplete="off"> C1
+                    </label>
+                    <label class="btn color02">
+                        <input type="radio" name="color" id="option2" value="color02" autocomplete="off"> C2
+                    </label>
+                    <label class="btn color03">
+                        <input type="radio" name="color" id="option3" value="color03" autocomplete="off"> C3
+                    </label>
+                    <label class="btn color04">
+                        <input type="radio" name="color" id="option4" value="color04" autocomplete="off"> C4
+                    </label>
+                    <label class="btn color05">
+                        <input type="radio" name="color" id="option5" value="color05" autocomplete="off"> C5
+                    </label>
+                    <label class="btn color06">
+                        <input type="radio" name="color" id="option6" value="color06" autocomplete="off"> C6
+                    </label>
+                    <label class="btn color07">
+                        <input type="radio" name="color" id="option7" value="color07" autocomplete="off"> C7
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="txtdescription" name="description" class="form-control"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Select Status</label>
+                    <select type="text" class="form-control" id="ddlstatus">
+                        <option value="-1">Select</option>
+                        <option value="0">Active</option>
+                        <option value="1">InActive</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Quantity</label>
+                    <input type="number" class="form-control" id="txtquantity" placeholder="Enter  Quantity" required>
+                </div>
+                <div class="form-group">
+                    <label>Trade Price</label>
+                    <input type="number" class="form-control" id="txtpurchasePrice" placeholder="Enter Trade Price" required>
+                </div>
+                <div class="form-group">
+                    <label>Sale Price</label>
+                    <input type="number" class="form-control" id="txtSalePrice" placeholder="Enter Sale Price" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Discount</label>
+                    <input type="number" class="form-control" id="txtdiscountprice" placeholder="Enter Discount" required>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                <button type="submit" class="btn btn-add" onclick="InsertUpdateProduct();">Submit</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Image Model -->
+<div class="modal fade" id="ImageModal">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Image</h4>
+            </div>
+            <div class="modal-body">
+                <img src="" id="showimg" class="img-responsive center" alt="" />
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /.Modal -->
+<script src="~/CustomJS/ManageProduct.js"></script>

@@ -1,0 +1,21 @@
+﻿@model List<PMSRepository.Models.Product>
+
+@foreach (var currentproduct in Model)
+{
+<div class="col-sm-2 col-xs-4">
+    <a href="javascript:void(0)" data-productid="@currentproduct.ProductID" data-Price="@currentproduct.SalePrice" data-alertquantity="@currentproduct.AlertQuantity" data-product_name="@currentproduct.ProductName" data_category_id="@currentproduct.CategoryID" class="add_to_cart" title="@currentproduct.ProductName" data-original-title="@currentproduct.ProductName">
+        <div class="product @currentproduct.Color flat-box waves-effect waves-block">
+            <h3 id="productname">@currentproduct.ProductName</h3>
+            <span></span>
+            <input type="hidden" value="idname-@currentproduct.ProductName" />
+            <input type="hidden" id="idprice-39" name="price" value="@currentproduct.AlertQuantity" />
+            <input type="hidden" id="category" name="category" value="@currentproduct.CategoryName" />
+            <div class="mask">
+                <h3>@currentproduct.SalePrice Rs</h3>
+                <p>@currentproduct.Description</p>
+            </div>
+            <img src="@currentproduct.FilePath" alt="img">
+        </div>
+    </a>
+</div>
+}

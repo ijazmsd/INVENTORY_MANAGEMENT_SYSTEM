@@ -1,0 +1,167 @@
+E:\PMS\PMS\PMS\bin\PMS.dll.config
+E:\PMS\PMS\PMS\bin\PMS.dll
+E:\PMS\PMS\PMS\bin\PMS.pdb
+E:\PMS\PMS\PMS\bin\roslyn\csc.exe
+E:\PMS\PMS\PMS\bin\roslyn\csc.exe.config
+E:\PMS\PMS\PMS\bin\roslyn\csc.rsp
+E:\PMS\PMS\PMS\bin\roslyn\csi.exe
+E:\PMS\PMS\PMS\bin\roslyn\csi.exe.config
+E:\PMS\PMS\PMS\bin\roslyn\csi.rsp
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.Managed.Core.targets
+E:\PMS\PMS\PMS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\PMS\PMS\PMS\bin\roslyn\System.AppContext.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Collections.Immutable.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Console.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.IO.Compression.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.IO.FileSystem.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.IO.Pipes.AccessControl.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.IO.Pipes.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Reflection.Metadata.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Security.AccessControl.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Security.Claims.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Security.Principal.Windows.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.ValueTuple.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Xml.XmlDocument.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Xml.XPath.dll
+E:\PMS\PMS\PMS\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\PMS\PMS\PMS\bin\roslyn\vbc.exe
+E:\PMS\PMS\PMS\bin\roslyn\vbc.exe.config
+E:\PMS\PMS\PMS\bin\roslyn\vbc.rsp
+E:\PMS\PMS\PMS\bin\roslyn\VBCSCompiler.exe
+E:\PMS\PMS\PMS\bin\roslyn\VBCSCompiler.exe.config
+E:\PMS\PMS\PMS\bin\PMSRepository.dll
+E:\PMS\PMS\PMS\bin\PMSRepository.pdb
+E:\PMS\PMS\PMS\obj\Debug\PMS.csprojAssemblyReference.cache
+E:\PMS\PMS\PMS\obj\Debug\PMS.csproj.CopyComplete
+E:\PMS\PMS\PMS\obj\Debug\PMS.dll
+E:\PMS\PMS\PMS\obj\Debug\PMS.pdb
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\PMS.dll.config
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\PMS.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\PMS.pdb
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\csc.exe
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\csc.exe.config
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\csc.rsp
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\csi.exe
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\csi.exe.config
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\csi.rsp
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.Managed.Core.targets
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.AppContext.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Collections.Immutable.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Console.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Diagnostics.StackTrace.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.IO.Compression.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.IO.FileSystem.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.IO.FileSystem.Primitives.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.IO.Pipes.AccessControl.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.IO.Pipes.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Reflection.Metadata.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Security.AccessControl.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Security.Claims.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Security.Cryptography.Encoding.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Security.Cryptography.Primitives.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Security.Principal.Windows.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Text.Encoding.CodePages.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.ValueTuple.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Xml.ReaderWriter.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Xml.XmlDocument.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Xml.XPath.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\System.Xml.XPath.XDocument.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\vbc.exe
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\vbc.exe.config
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\vbc.rsp
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\VBCSCompiler.exe
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\roslyn\VBCSCompiler.exe.config
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\PMSRepository.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\bin\PMSRepository.pdb
+F:\Ijaz Ahmad\Project\PMS\PMS\obj\Debug\PMS.csproj.CoreCompileInputs.cache
+F:\Ijaz Ahmad\Project\PMS\PMS\obj\Debug\PMS.csproj.CopyComplete
+F:\Ijaz Ahmad\Project\PMS\PMS\obj\Debug\PMS.dll
+F:\Ijaz Ahmad\Project\PMS\PMS\obj\Debug\PMS.pdb
+F:\Ijaz Ahmad\Project\PMS\PMS\obj\Debug\PMS.csproj.AssemblyReference.cache
+D:\POS_System\PMS\bin\PMS.dll
+D:\POS_System\PMS\bin\PMS.pdb
+D:\POS_System\PMS\bin\roslyn\csc.exe
+D:\POS_System\PMS\bin\roslyn\csc.exe.config
+D:\POS_System\PMS\bin\roslyn\csc.rsp
+D:\POS_System\PMS\bin\roslyn\csi.exe
+D:\POS_System\PMS\bin\roslyn\csi.exe.config
+D:\POS_System\PMS\bin\roslyn\csi.rsp
+D:\POS_System\PMS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\POS_System\PMS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\POS_System\PMS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\POS_System\PMS\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\POS_System\PMS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\POS_System\PMS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\POS_System\PMS\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\POS_System\PMS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\POS_System\PMS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\POS_System\PMS\bin\roslyn\Microsoft.Managed.Core.targets
+D:\POS_System\PMS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\POS_System\PMS\bin\roslyn\System.AppContext.dll
+D:\POS_System\PMS\bin\roslyn\System.Collections.Immutable.dll
+D:\POS_System\PMS\bin\roslyn\System.Console.dll
+D:\POS_System\PMS\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\POS_System\PMS\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\POS_System\PMS\bin\roslyn\System.IO.Compression.dll
+D:\POS_System\PMS\bin\roslyn\System.IO.FileSystem.dll
+D:\POS_System\PMS\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\POS_System\PMS\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\POS_System\PMS\bin\roslyn\System.IO.Pipes.dll
+D:\POS_System\PMS\bin\roslyn\System.Reflection.Metadata.dll
+D:\POS_System\PMS\bin\roslyn\System.Security.AccessControl.dll
+D:\POS_System\PMS\bin\roslyn\System.Security.Claims.dll
+D:\POS_System\PMS\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\POS_System\PMS\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\POS_System\PMS\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\POS_System\PMS\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\POS_System\PMS\bin\roslyn\System.Security.Principal.Windows.dll
+D:\POS_System\PMS\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\POS_System\PMS\bin\roslyn\System.ValueTuple.dll
+D:\POS_System\PMS\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\POS_System\PMS\bin\roslyn\System.Xml.XmlDocument.dll
+D:\POS_System\PMS\bin\roslyn\System.Xml.XPath.dll
+D:\POS_System\PMS\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\POS_System\PMS\bin\roslyn\vbc.exe
+D:\POS_System\PMS\bin\roslyn\vbc.exe.config
+D:\POS_System\PMS\bin\roslyn\vbc.rsp
+D:\POS_System\PMS\bin\roslyn\VBCSCompiler.exe
+D:\POS_System\PMS\bin\roslyn\VBCSCompiler.exe.config
+D:\POS_System\PMS\bin\PMSRepository.dll
+D:\POS_System\PMS\bin\PMSRepository.pdb
+D:\POS_System\PMS\obj\Debug\PMS.csproj.AssemblyReference.cache
+D:\POS_System\PMS\obj\Debug\PMS.csproj.CoreCompileInputs.cache
+D:\POS_System\PMS\obj\Debug\PMS.csproj.CopyComplete
+D:\POS_System\PMS\obj\Debug\PMS.dll
+D:\POS_System\PMS\obj\Debug\PMS.pdb
+D:\POS_System\PMS\bin\PMS.dll.config

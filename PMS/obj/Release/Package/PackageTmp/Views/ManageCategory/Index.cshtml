@@ -1,0 +1,48 @@
+﻿@{
+    Layout = "~/Views/shared/_Layout.cshtml";
+}
+
+<!-- Page Content -->
+<div class="container">
+    <div id="CategoryDetail_PartialView"></div>
+    <!-- Button trigger modal -->
+    <button type="button" class="btn btn-add btn-lg" data-toggle="modal" data-target="#AddCategory">
+        Add Category
+    </button>
+</div>
+<!-- /.container -->
+<!-- Modal -->
+<div class="modal fade" id="AddCategory" role="dialog" aria-labelledby="myModalLabel">
+
+  
+    <input type="hidden" class="form-control" id="txtCategoryID" value="0">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Add Category</h4>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>Category Name</label>
+                    @*<input type="text" class="form-control" id="txtcategoryname" placeholder="Category Name" required>*@
+                    <input type="text" class="form-control" id="txtCategoryName" placeholder="Category Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Select Status</label>
+                    <select type="text" class="form-control" id="ddlstatus" required>
+                        <option value="-1">Select</option>
+                        <option value="0">Active</option>
+                        <option value="1">InActive</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                <button type="submit" class="btn btn-add" onclick="InsertUpdateCategory();">Submit</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /.Modal -->
+<script src="~/CustomJS/ManageCategory.js"></script>

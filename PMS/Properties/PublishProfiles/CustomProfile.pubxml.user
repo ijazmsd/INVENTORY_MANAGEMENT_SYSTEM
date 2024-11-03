@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA1zcKbqLJu0GoK8MdRF0euQAAAAACAAAAAAAQZgAAAAEAACAAAABJG8/5C8U9RqEIWjU2U5iyq5YTZPDzzgEXX7R++p+uJQAAAAAOgAAAAAIAACAAAADhBwZPf1gJUmNt25DhaqTpeqsXoVTp2ybvZ1cRewXWGyAAAADkkx5/4682F0h+b3J7yT2dmtDDi5IlB/RM2BUFeJT/5EAAAABeG+nHkH2P49w4IyNNFaVApxME5yHLqwVpkLOqP4zQ7tqkIv2+Vx2O++MyIELgKP8BIJaa8MWzzpyJMLyhNz0U</EncryptedPassword>
+    <_PublishTargetUrl>ftp://www.mjksunphrma.com</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="CustomJs/ManagePOS.js">
+      <publishTime>10/29/2020 01:17:52</publishTime>
+    </File>
+    <File Include="Views/ManageCategory/Index.cshtml">
+      <publishTime>10/27/2020 22:03:21</publishTime>
+    </File>
+    <File Include="Views/ManageSupplier/_ManageSupplierList.cshtml">
+      <publishTime>10/28/2020 20:49:46</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,83 @@
+﻿@{
+    Layout = "~/Views/shared/_Layout.cshtml";
+}
+
+<style>
+    .pending {
+        background-color: #e67e22;
+        font-weight: 700;
+        font-size: 9px;
+        padding: 5px;
+        color: #fff;
+        border-radius: 3px;
+    }
+</style>
+<!-- Page Content -->
+<div class="container">
+    <div id="SupplierDetail_partialview"></div>
+    <!-- Button trigger modal -->
+    <button type="button" class="btn btn-add btn-lg" onclick="ClearFeilds();" data-toggle="modal" data-target="#AddSupplier">
+        Add Party
+    </button>
+</div>
+<!-- /.container -->
+<!-- Modal -->
+<div class="modal fade" id="AddSupplier" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Add Party</h4>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" class="form-control" id="txtPartyID" value="0">
+                <div class="form-group">
+                    <label for="DeliveryBoyName">First Name</label>
+                    <input type="text" name="name" maxlength="50" Required class="form-control" id="txtFirstName" placeholder="First Name">
+                </div>
+                <div class="form-group">
+                    <label for="DeliveryBoyPhone">Last Name</label>
+                    <input type="text" name="phone" maxlength="30" class="form-control" id="txtLastName" placeholder="Last Name">
+                </div>
+                <div class="form-group">
+                    <label for="DeliveryBoyEmail">Company</label>
+                    <input type="text" maxlength="50" name="email" class="form-control" id="txtCompanyName" placeholder="Company Name">
+                </div>
+                <div class="form-group">
+                    <label for="DeliveryBoyCnic">Phone No</label>
+                    <input type="number" maxlength="50" name="cnic" class="form-control" id="txtPhoneNumber" placeholder="Phone">
+                </div>
+                <div class="form-group">
+                    <label for="DeliveryBoyDiscount">Email</label>
+                    <input type="email" name="Description" class="form-control" id="txtEmail" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <label for="DeliveryBoyDiscount">Address</label>
+                    <input type="text" name="Description" class="form-control" id="txtAddress" placeholder="Address">
+                </div>
+                <div class="form-group">
+                    <label>Party Type</label>
+                    <select type="text" class="form-control" id="ddlPartyTypeID" required>
+                        <option value="-1">Select</option>
+                        <option value="1">Customer</option>
+                        <option value="2">Supplier</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Party Status</label>
+                    <select type="text" class="form-control" id="ddlPartyStatus" required>
+                        <option value="-1">Select</option>
+                        <option value="1">Permanent</option>
+                        <option value="2">Temporary</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                <button type="submit" class="btn btn-add" onclick="InsertUpdateParty();">Submit</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /.Modal -->
+<script src="~/CustomJs/ManageSupplier.js"></script>

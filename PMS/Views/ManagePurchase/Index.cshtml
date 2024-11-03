@@ -1,0 +1,223 @@
+﻿
+@{
+    ViewBag.Title = "Purchase";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<style>
+    th {
+        font-weight: bold;
+    }
+
+    .StatTable td {
+        text-align: left !important;
+    }
+
+    .statCart i {
+        border-right: 1px solid #fff !important;
+    }
+
+    .Purchase {
+        position: absolute;
+        left: 16%;
+    }
+
+    .PurchasePayment {
+        position: absolute;
+        right: 16%;
+    }
+    .pending {
+        background-color: #e67e22;
+        font-weight: 700;
+        font-size: 9px;
+        padding: 5px;
+        color: #fff;
+        border-radius: 3px;
+    }
+</style>
+
+<div class="container">
+    <div class="row" style="margin-top:85px;">
+        <div class="col-md-12">
+            <!-- tab navigation -->
+            <ul class="nav nav-tabs">
+                <li class="active PurchaseTab"><a href="#purchase" onclick="Clear(); ClearProduct();" data-toggle="tab"><i class="ui-icon-cart" aria-hidden="true"></i> Purchase</a></li>
+                <li class="PurchaseDetailTab"><a href="#purchasedetail" onclick="PurchaseList_PartialView();" data-toggle="tab"><i class="fa fa-building-o" aria-hidden="true"></i>Supplier Payment Detail</a></li>
+                <li class="StockInfromationDetailTab"><a href="#StockInfromationDetail" onclick="StockInfromationDetail_PartialView();" data-toggle="tab"><i class="fa fa-building-o" aria-hidden="true"></i>Stock Infromation</a></li>
+            </ul>
+
+            <!-- tab sections -->
+            <div class="tab-content">
+                <!-- General setting tab -->
+                <div class="tab-pane fade in active PurchaseTab" id="purchase">
+                    <h1>Purchase</h1>
+                    <div class="form-group col-md-6">
+                        <label>Select Supplier</label>
+                        <select class="js-select-options form-control" name="suppliers" id="ddlsupplier">
+                            <option value="0">Select Supplier</option>
+                        </select>
+                    </div>
+                    <div class="form-group col-md-6">
+                        <label>Select Payment Method</label>
+                        <select class="form-control" id="ddlpaymentmode">
+                            <option value="1">Cash</option>
+                        </select>
+                    </div>
+                    <div class="row rangeStat" style="margin-top:115px; margin-bottom:15px;">
+                        <div class="col-md-12">
+                            <div class="statCart">
+                                <h1 class="statYear">Purchase Detail</h1>
+                                <div id="statyears">
+                                    <table class="StatTable">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <input type="text" value="0" hidden="hidden" id="txtPurchaseId" />
+                                                    <label>Product</label><br />
+                                                    <select class="js-select-options form-control" id="ddlproduct">
+                                                        <option value="0">Select Product</option>
+                                                    </select>
+                                                </td>
+                                                <td>
+                                                    <label>Sale Price</label>
+                                                    <input type="number" disabled="disabled" readonly="readonly" class="form-control" id="txtsaleprice" />
+                                                </td>
+                                                <td>
+                                                    <label>Purchase Price</label>
+                                                    <input type="number" disabled="disabled" readonly="readonly" class="form-control" id="txtpurchaseprice" />
+                                                </td>
+
+                                            </tr>
+                                            <tr>
+                                                @*<td>
+                                            <label>Discount(%)</label>
+                                            <input type="number" class="form-control" id="txtdiscount" />
+                                        </td>*@
+                                                <td>
+                                                    <label>Quantity</label>
+                                                    <input type="number" class="form-control" id="txtquantity" />
+                                                </td>
+                                                <td>
+                                                    <label>Bonus</label>
+                                                    <input type="number" class="form-control" id="txtbonus" value="0" />
+                                                </td>
+                                                <td>
+                                                    <button class="rangeStat button  btn-Year" onclick="PurchaseItems();" type="button">Add</button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="3">
+                                                    <div id="PurchaseDetail_PartialView"></div>
+
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                        <tfoot class="footer-section">
+                                            <tr>
+                                                <td colspan="3" style="height:330px;">
+                                                    <div class="table-responsive col-sm-12 totalTab" style="margin-top:20px; height:100%;">
+                                                        <table class="table">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td class="active" width="40%">SubTotal</td>
+                                                                    <td class="whiteBg" width="60%">
+                                                                        <span id="Subtot">0</span> Rs    <span class="float-right"><b id="ItemsNum"><span>0</span> items</b></span>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td class="active">Order TAX</td>
+                                                                    <td class="whiteBg">
+                                                                        <input type="text" value="0%" onchange="total_change()" id="" class="total-input TAX" placeholder="N/A" maxlength="5">
+                                                                        <span class="float-right"><b id="taxValue">0.000 Rs</b></span>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td class="active">Discount</td>
+                                                                    <td class="whiteBg">
+                                                                        <input type="text" value="0%" onchange="total_change()" id="" class="total-input Remise" placeholder="N/A" maxlength="5">
+                                                                        <span class="float-right"><b id="RemiseValue">0.000 Rs</b></span>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td class="active">Total</td>
+                                                                    <td class="whiteBg light-blue text-bold"><span id="total">0</span> RS</td>
+                                                                </tr>
+                                                            </tbody>
+                                                            <tfoot>
+                                                                <tr>
+                                                                    <td colspan="3">
+                                                                        <button type="button" onclick="purchaseBtn();" class="btn btn-blue col-md-4 flat-box-btn waves-effect waves-button Purchase"><h5 class="text-bold">Save</h5></button>
+                                                                        <button type="button" onclick="PurchasePaymentModel();" class="btn btn-green col-md-4 flat-box-btn waves-effect waves-button PurchasePayment"><h5 class="text-bold">PAYMENT</h5></button>
+
+                                                                    </td>
+                                                                </tr>
+                                                            </tfoot>
+                                                        </table>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tfoot>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <br />
+                </div>
+                <!-- PurchaseDetail tab -->
+                <div class="tab-pane fade in PurchaseDetailTab" id="purchasedetail">
+                    <div id="PurchaseList_PartialView"></div>
+                </div>
+                <!--Stock Information Detail -->
+                <div class="tab-pane fade in StockInfromationDetailTab" id="StockInfromationDetail">
+                    <div id="StockinformationDetail_PartialView"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="AddPurchase">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="AddPurchase">Add Purchase</h4>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <h3 id="ItemsNum2"><span></span> items</h3>
+                </div>
+                <div class="form-group">
+                    <h2 id="TotalModal"></h2>
+                </div>
+                <div class="form-group">
+                    <label for="paymentMethod">Payment method:</label>
+                    <select class="js-select-options form-control" id="paymentMethod">
+                        <option value="1">Cash</option>
+                    </select>
+                </div>
+                <div class="form-group Paid">
+                    <label for="Paid">Paid</label>
+                    <input type="text" name="paid" class="form-control" id="Paid" placeholder="Paid">
+                </div>
+                <div class="form-group ReturnChange">
+                    <h3 id="ReturnChange">Change <span>0</span> Rs</h3>
+                </div>
+                <div class="clearfix"></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-add" onclick="AddPurchasePayment()">Submit</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /.Modal -->
+
+<script src="~/CustomJs/ManagePurchase.js"></script>
+<script>
+    $(document).ready(function () {
+        $('#loading-image').hide();
+    });
+</script>

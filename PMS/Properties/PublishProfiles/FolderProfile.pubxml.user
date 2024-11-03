@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>F:\Ijaz Ahmad\PMSDeployLatest</_PublishTargetUrl>
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA1zcKbqLJu0GoK8MdRF0euQAAAAACAAAAAAAQZgAAAAEAACAAAAAuQcfCemPgU5+P3dbzUeEsRXldEbIS4lC9dngrMMqX6wAAAAAOgAAAAAIAACAAAAB4FyPP5a8v02V6lwkZH1jpJ4DD7smrbB8VYMmOihCnGyAAAAAtUSFGbOqCew7Ly5VCD7Ad4/v5IjKQegwdukb36uJiKkAAAABATiouCTJXaRT0ysOYEr2mGu/RcVnEDr0Ujr/6hmqcSqboTD4RVrBiN2C7nXbX+ahWyZBYKECoi2g690+GZV0M</EncryptedPassword>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/Antlr3.Runtime.dll">
+      <publishTime>09/11/2013 05:29:20</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNet.TelemetryCorrelation.dll">
+      <publishTime>06/29/2017 04:05:26</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>05/25/2018 02:38:22</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>07/26/2012 00:48:56</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>11/09/2019 00:56:44</publishTime>
+    </File>
+    <File Include="bin/PMS.dll">
+      <publishTime>12/31/2020 18:27:40</publishTime>
+    </File>
+    <File Include="bin/PMS.pdb">
+      <publishTime>12/31/2020 18:27:40</publishTime>
+    </File>
+    <File Include="bin/PMSRepository.dll">
+      <publishTime>12/31/2020 18:27:40</publishTime>
+    </File>
+    <File Include="bin/PMSRepository.pdb">
+      <publishTime>12/31/2020 18:27:40</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>05/25/2018 02:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>05/25/2018 02:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>05/25/2018 02:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>05/25/2018 02:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe.config">
+      <publishTime>05/25/2018 02:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>05/25/2018 02:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>05/25/2018 02:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.targets">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.AppContext.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Console.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.FileVersionInfo.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.StackTrace.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.Primitives.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Pipes.AccessControl.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Pipes.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.AccessControl.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Claims.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Encoding.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Primitives.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Principal.Windows.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Text.Encoding.CodePages.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.ValueTuple.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.ReaderWriter.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XmlDocument.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.XDocument.dll">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>05/25/2018 02:38:24</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>07/19/2017 23:01:30</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>02/02/2018 01:20:56</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>02/02/2018 01:16:32</publishTime>
+    </File>
+    <File Include="bin/System.Web.Optimization.dll">
+      <publishTime>02/12/2014 04:26:04</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>02/02/2018 01:16:56</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>02/02/2018 01:20:56</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>02/02/2018 01:20:56</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>02/02/2018 01:20:56</publishTime>
+    </File>
+    <File Include="bin/WebGrease.dll">
+      <publishTime>01/24/2014 02:57:34</publishTime>
+    </File>
+    <File Include="Content/PagedList.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/bootstrap-datepicker.min.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/bootstrap-horizon.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/bootstrap.min.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/dataTables.bootstrap.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/daterangepicker.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/font-awesome.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/font-awesome.min.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/jquery-ui.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/keyboard-previewkeyset.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/keyboard.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/loader.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/normalize.min.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/reset.min.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/select2.min.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/Style-Light.css">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="css/summernote.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/sweetalert.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="css/waves.min.css">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="CustomJs/Admin.js">
+      <publishTime>10/27/2020 21:55:09</publishTime>
+    </File>
+    <File Include="CustomJs/ManageCategory.js">
+      <publishTime>11/08/2020 21:20:33</publishTime>
+    </File>
+    <File Include="CustomJs/ManageCompany.js">
+      <publishTime>11/08/2020 21:20:33</publishTime>
+    </File>
+    <File Include="CustomJs/ManageDeliveryBoy.js">
+      <publishTime>10/24/2020 23:25:16</publishTime>
+    </File>
+    <File Include="CustomJs/ManageExpense.js">
+      <publishTime>10/18/2020 10:19:00</publishTime>
+    </File>
+    <File Include="CustomJs/ManageExpenseHead.js">
+      <publishTime>10/28/2020 00:53:03</publishTime>
+    </File>
+    <File Include="CustomJs/ManageExpenseName.js">
+      <publishTime>10/17/2020 18:21:01</publishTime>
+    </File>
+    <File Include="CustomJs/ManagePOS.js">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="CustomJs/ManageProduct.js">
+      <publishTime>11/13/2020 15:41:07</publishTime>
+    </File>
+    <File Include="CustomJs/ManagePurchase.js">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="CustomJs/ManageReport.js">
+      <publishTime>11/08/2020 23:03:45</publishTime>
+    </File>
+    <File Include="CustomJs/ManageSale.js">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="CustomJs/ManageSupplier.js">
+      <publishTime>11/09/2020 12:55:28</publishTime>
+    </File>
+    <File Include="CustomJs/ManageUser.js">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="favicon.ico">
+      <publishTime>10/17/2020 18:05:52</publishTime>
+    </File>
+    <File Include="fonts/ANUDI___.ttf">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="fonts/ANUDRG__.ttf">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="fonts/fontawesome-webfont.eot">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="fonts/fontawesome-webfont.svg">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="fonts/fontawesome-webfont.ttf">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="fonts/fontawesome-webfont.woff">
+      <publishTime>10/18/2020 10:50:02</publishTime>
+    </File>
+    <File Include="fonts/fontawesome-webfont.woff2">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="fonts/FontAwesome.otf">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff2">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="fonts/S6u9w4BMUTPHh6UVSwiPGQ.woff2">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>10/17/2020 18:05:52</publishTime>
+    </File>
+    <File Include="Image/ProductImage/adminpanel.PNG">
+      <publishTime>11/13/2020 15:41:42</publishTime>
+    </File>
+    <File Include="img/logo.jpg">
+      <publishTime>10/17/2020 11:03:31</publishTime>
+    </File>
+    <File Include="img/Preloader.gif">
+      <publishTime>10/17/2020 22:04:37</publishTime>
+    </File>
+    <File Include="js/app.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/bootstrap-datepicker.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/bootstrap.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/Chart.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/credit-card-scanner.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/dataTables.bootstrap.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/daterangepicker.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery-2.2.2.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.creditCardValidator.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.dataTables.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.form.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.keyboard.extension-all.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.keyboard.extension-extender.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.keyboard.extension-typing.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.keyboard.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.mousewheel.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.redirect.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/jquery.slimscroll.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/loading.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/moment.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/Notification.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/select2.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/summernote.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/sweetalert.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/tether.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="js/waves.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.min.map">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.min.js">
+      <publishTime>10/18/2020 10:50:03</publishTime>
+    </File>
+    <File Include="Views/Login/Login.cshtml">
+      <publishTime>11/08/2020 21:20:33</publishTime>
+    </File>
+    <File Include="Views/ManageCategory/CategoryDetail_PartialView.cshtml">
+      <publishTime>11/09/2020 01:16:36</publishTime>
+    </File>
+    <File Include="Views/ManageCategory/Index.cshtml">
+      <publishTime>11/08/2020 21:20:33</publishTime>
+    </File>
+    <File Include="Views/ManageCompanies/CompanyDetail_PartialView.cshtml">
+      <publishTime>11/09/2020 02:18:28</publishTime>
+    </File>
+    <File Include="Views/ManageCompanies/Index.cshtml">
+      <publishTime>11/09/2020 00:40:34</publishTime>
+    </File>
+    <File Include="Views/ManageExpense/ExpenseDetail_PartialView.cshtml">
+      <publishTime>10/18/2020 10:37:21</publishTime>
+    </File>
+    <File Include="Views/ManageExpense/Index.cshtml">
+      <publishTime>10/18/2020 10:28:46</publishTime>
+    </File>
+    <File Include="Views/ManageExpenseHead/ExpenseHeadDetail_PartialView.cshtml">
+      <publishTime>10/18/2020 10:26:36</publishTime>
+    </File>
+    <File Include="Views/ManageExpenseHead/Index.cshtml">
+      <publishTime>10/17/2020 18:14:56</publishTime>
+    </File>
+    <File Include="Views/ManageExpenseName/ExpenseNameDetail_PartialView.cshtml">
+      <publishTime>10/18/2020 10:59:38</publishTime>
+    </File>
+    <File Include="Views/ManageExpenseName/Index.cshtml">
+      <publishTime>10/17/2020 18:14:56</publishTime>
+    </File>
+    <File Include="Views/ManagePOS/AllSaleDetail_PartialView.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManagePOS/CategoryList_PartialView.cshtml">
+      <publishTime>10/25/2020 03:12:43</publishTime>
+    </File>
+    <File Include="Views/ManagePOS/Index.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManagePOS/ProductList_PartialView.cshtml">
+      <publishTime>11/08/2020 21:20:33</publishTime>
+    </File>
+    <File Include="Views/ManagePOS/SaleDetail_PartialView.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManagePOS/TodaySaleDetail_PartialView.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManageProduct/Index.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManageProduct/ProductDetail_PartialView.cshtml">
+      <publishTime>11/13/2020 15:41:07</publishTime>
+    </File>
+    <File Include="Views/ManagePurchase/Index.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManagePurchase/PurchaseDetail_PartialView.cshtml">
+      <publishTime>11/08/2020 21:56:51</publishTime>
+    </File>
+    <File Include="Views/ManagePurchase/PurchaseList_PartialView.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManagePurchase/StockinformationDetail_PartialView.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManageReport/Index.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManageReport/ProductDetail_PartialView.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManageReport/SaleTypeDetail_PartialView.cshtml">
+      <publishTime>11/08/2020 01:42:11</publishTime>
+    </File>
+    <File Include="Views/ManageSale/Index.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManageSale/SaleDetail_PartialView.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManageSale/Sales_PartialView.cshtml">
+      <publishTime>11/09/2020 01:34:00</publishTime>
+    </File>
+    <File Include="Views/ManageSupplier/Index.cshtml">
+      <publishTime>11/09/2020 12:32:40</publishTime>
+    </File>
+    <File Include="Views/ManageSupplier/SupplierDetail_partialview.cshtml">
+      <publishTime>11/09/2020 12:42:55</publishTime>
+    </File>
+    <File Include="Views/ManageSupplier/SupplierDeteil_partialview.cshtml">
+      <publishTime>10/31/2020 00:05:38</publishTime>
+    </File>
+    <File Include="Views/ManageSupplier/SupplierList.cshtml">
+      <publishTime>10/30/2020 22:27:03</publishTime>
+    </File>
+    <File Include="Views/ManageSupplier/_ManageSupplierList.cshtml">
+      <publishTime>10/21/2020 21:19:33</publishTime>
+    </File>
+    <File Include="Views/ManageUser/Index.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/ManageUser/ManageUsers_PartialView.cshtml">
+      <publishTime>12/31/2020 18:14:46</publishTime>
+    </File>
+    <File Include="Views/Shared/Error.cshtml">
+      <publishTime>10/17/2020 18:05:52</publishTime>
+    </File>
+    <File Include="Views/Shared/_Layout.cshtml">
+      <publishTime>11/08/2020 23:56:24</publishTime>
+    </File>
+    <File Include="Views/Web.config">
+      <publishTime>10/17/2020 18:05:52</publishTime>
+    </File>
+    <File Include="Views/_ViewStart.cshtml">
+      <publishTime>10/25/2020 05:33:11</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>12/31/2020 18:27:41</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

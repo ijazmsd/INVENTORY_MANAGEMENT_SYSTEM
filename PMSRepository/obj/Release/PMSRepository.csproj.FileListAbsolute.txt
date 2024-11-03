@@ -1,0 +1,15 @@
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\PMSRepository.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\PMSRepository.pdb
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\Newtonsoft.Json.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\System.Web.Mvc.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\System.Web.WebPages.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\System.Web.WebPages.Razor.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\System.Web.Razor.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\Microsoft.Web.Infrastructure.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\System.Web.WebPages.Deployment.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Release\Newtonsoft.Json.xml
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Release\PMSRepository.csprojAssemblyReference.cache
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Release\PMSRepository.csproj.CoreCompileInputs.cache
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Release\PMSRepository.csproj.CopyComplete
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Release\PMSRepository.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Release\PMSRepository.pdb

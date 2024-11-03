@@ -1,0 +1,71 @@
+﻿@model IEnumerable<PMSRepository.Models.ManageUsers>
+
+<link href="~/css/Admin/styles.css" rel="stylesheet">
+
+<table class="table table-striped" id="tblPreviliges">
+    <tr>
+        <th>UserCode</th>
+        <th>UserName</th>
+        <th>Remarks</th>
+        <th>RoleName</th>
+        <th>ShiftName</th>
+        <th>StatusName</th>
+        <th>Password</th>
+
+        <th>Options</th>
+
+
+    </tr>
+    @foreach (var currentRole in Model)
+    {
+        <tr>
+
+            <td>
+                @currentRole.UserCode
+            </td>
+            <td>
+                @currentRole.UserName
+            </td>
+            <td>
+                @currentRole.Remarks
+            </td>
+            <td>
+                @currentRole.RoleName
+
+            </td>
+            <td>
+                @currentRole.shiftname
+            </td>
+            <td>
+                @currentRole.StatusName
+            </td>
+
+            <td>
+                ********
+
+            </td>
+            <td>
+                <span id="Edit_Users" data-remarks="@currentRole.Remarks" data-password="@currentRole.Password" data-user-name="@currentRole.UserName" data-status-id="@currentRole.StatusID" data-Role-id="@currentRole.RoleID" data-usershift-id="@currentRole.shiftid" data-usershift-name="@currentRole.shiftname" data-user-id="@currentRole.UserID" data-target="#AddUser" @*onclick="GetAllShifts();"*@ data-toggle="modal" class="EditUser btn btn-default">
+                    <i class="fa fa-edit"></i>
+                    Edit
+                </span>
+                @*<span id="Edit_OutLet" data-remarks="@currentRole.Remarks" data-password="@currentRole.Password" data-username="@currentRole.UserName" data-status-id="@currentRole.StatusID" data-Role-id="@currentRole.RoleID" data-user-id="@currentRole.UserID" data-target="#dlgEditUserOutLet" data-toggle="modal" class="EditUserOutlet btn btn-primary ">
+                    <i class="fa fa-plus"></i>
+                    Outlet User
+                </span>
+                <span id="Edit_Store" data-remarks="@currentRole.Remarks" data-password="@currentRole.Password" data-username="@currentRole.UserName" data-status-id="@currentRole.StatusID" data-Role-id="@currentRole.RoleID" data-user-id="@currentRole.UserID" data-target="#dlgEditUserStore" data-toggle="modal" class="EditUserStore btn btn-primary ">
+                    <i class="fa fa-plus"></i>
+                    Store User
+                </span>
+                <span id="Edit_Kitchen" data-remarks="@currentRole.Remarks" data-password="@currentRole.Password" data-username="@currentRole.UserName" data-status-id="@currentRole.StatusID" data-Role-id="@currentRole.RoleID" data-user-id="@currentRole.UserID" data-target="#dlgEditUserKitchen" data-toggle="modal" class="EditUserkitchen btn btn-primary ">
+                    <i class="fa fa-plus"></i>
+                    Kitchen User
+                </span>*@
+            </td>
+        </tr>
+    }
+
+</table>
+<script src="~/js/app.js"></script>
+
+

@@ -1,0 +1,43 @@
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\PMSRepository.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\PMSRepository.pdb
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\Newtonsoft.Json.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\System.Web.Mvc.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\System.Web.WebPages.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\System.Web.WebPages.Razor.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\System.Web.Razor.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\Microsoft.Web.Infrastructure.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\System.Web.WebPages.Deployment.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\bin\Debug\Newtonsoft.Json.xml
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Debug\PMSRepository.csproj.CoreCompileInputs.cache
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Debug\PMSRepository.csproj.CopyComplete
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Debug\PMSRepository.dll
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Debug\PMSRepository.pdb
+E:\PMS\PMS\PMSRepository\bin\Debug\PMSRepository.dll
+E:\PMS\PMS\PMSRepository\bin\Debug\PMSRepository.pdb
+E:\PMS\PMS\PMSRepository\bin\Debug\Newtonsoft.Json.dll
+E:\PMS\PMS\PMSRepository\bin\Debug\System.Web.Mvc.dll
+E:\PMS\PMS\PMSRepository\bin\Debug\System.Web.WebPages.dll
+E:\PMS\PMS\PMSRepository\bin\Debug\System.Web.WebPages.Razor.dll
+E:\PMS\PMS\PMSRepository\bin\Debug\System.Web.Razor.dll
+E:\PMS\PMS\PMSRepository\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\PMS\PMS\PMSRepository\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\PMS\PMS\PMSRepository\bin\Debug\Newtonsoft.Json.xml
+E:\PMS\PMS\PMSRepository\obj\Debug\PMSRepository.csproj.CopyComplete
+E:\PMS\PMS\PMSRepository\obj\Debug\PMSRepository.dll
+E:\PMS\PMS\PMSRepository\obj\Debug\PMSRepository.pdb
+F:\Ijaz Ahmad\Project\PMS\PMSRepository\obj\Debug\PMSRepository.csproj.AssemblyReference.cache
+D:\POS_System\PMSRepository\bin\Debug\PMSRepository.dll
+D:\POS_System\PMSRepository\bin\Debug\PMSRepository.pdb
+D:\POS_System\PMSRepository\bin\Debug\Newtonsoft.Json.dll
+D:\POS_System\PMSRepository\bin\Debug\System.Web.Mvc.dll
+D:\POS_System\PMSRepository\bin\Debug\System.Web.WebPages.dll
+D:\POS_System\PMSRepository\bin\Debug\System.Web.WebPages.Razor.dll
+D:\POS_System\PMSRepository\bin\Debug\System.Web.Razor.dll
+D:\POS_System\PMSRepository\bin\Debug\Microsoft.Web.Infrastructure.dll
+D:\POS_System\PMSRepository\bin\Debug\System.Web.WebPages.Deployment.dll
+D:\POS_System\PMSRepository\bin\Debug\Newtonsoft.Json.xml
+D:\POS_System\PMSRepository\obj\Debug\PMSRepository.csproj.AssemblyReference.cache
+D:\POS_System\PMSRepository\obj\Debug\PMSRepository.csproj.CoreCompileInputs.cache
+D:\POS_System\PMSRepository\obj\Debug\PMSRepository.csproj.CopyComplete
+D:\POS_System\PMSRepository\obj\Debug\PMSRepository.dll
+D:\POS_System\PMSRepository\obj\Debug\PMSRepository.pdb

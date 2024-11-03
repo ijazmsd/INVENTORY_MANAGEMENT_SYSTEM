@@ -1,0 +1,129 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container">
+    <div class="row" style="margin-top:100px;">
+        <div class="col-md-12">
+            <!-- tab navigation -->
+            <ul class="nav nav-tabs">
+                @*<li class="active"><a href="#setting" data-toggle="tab"><i class="fa fa-cog" aria-hidden="true"></i> Settings</a></li>*@
+                <li class=""><a href="#users" data-toggle="tab"><i class="fa fa-users" aria-hidden="true"></i> Users</a></li>
+                @*<li class=""><a href="#stores" data-toggle="tab"><i class="fa fa-building-o" aria-hidden="true"></i> Stores</a></li>
+                    <li class=""><a href="#warehouses" data-toggle="tab"><i class="fa fa-building" aria-hidden="true"></i> Warehouses</a></li>*@
+            </ul>
+
+            <!-- tab sections -->
+            <div class="tab-content">
+                <!-- General setting tab -->
+                <!-- users tab -->
+                <!-- Stores tab -->
+                <!-- Warehouse tab -->
+
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="AddUser" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <h4 class="modal-title" id="myModalLabel">Create New User</h4>
+                </div>
+                <form action="" method="post" accept-charset="utf-8" enctype="multipart/form-data">
+                    <div class="modal-body">
+                        <div class="form-group">
+                            <input type="hidden" class="form-control" id="txtUserID">
+                            <label for="username">Username *</label>
+                            <input type="text" placeholder="Enter User Name" id="txtNewUserName" class="form-control" required>
+
+                        </div>
+                        <div class="form-group">
+
+                            <label for="role">Select Role</label><br>
+                            <select id="Users_Roles_Dropdown" class="form-control select_custom_property">
+                                <option value="-1">Select Role</option>
+                                <option value="1">Admin</option>
+                                <option value="2">Sales Staff</option>
+                            </select>
+                            @*<label class="radio-inline">
+            <input type="radio" name="role" id="Users_Roles_Dropdown" value="1" checked> Admin
+        </label>
+        <label class="radio-inline">
+            <input type="radio" name="role" id="Users_Roles_Dropdown" value="2" checked> Sales Staff
+        </label>*@
+
+
+                        </div>
+                        <div class="form-group">
+                            <label for="lblUserName_Edit">Description</label>
+                            <input type="text" placeholder="Enter Description" id="txtNewUserDesc" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password *</label>
+                            <input type="password" placeholder="Enter Password" id="txtNewPassword" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirm_password">Repeat Password *</label>
+                            <input type="password" name="PasswordRepeat" class="form-control" id="confirm_password" placeholder="Repeat Password" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="boldtext">  Select Shift: </label>
+                            <select id="Users_Shift_Dropdown" class="form-control select_custom_property">
+                                @*<option value="-1">Select Shift</option>*@
+
+                                <option value="1">Morning</option>
+                                <option value="2">Evning</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="boldtext"> Select User Status: </label>
+                            <select id="Users_status_Dropdown_new" class="form-control select_custom_property">
+
+                               
+                                <option value="0" selected="selected">Active</option>
+                                <option value="1" selected="selected">InActive </option>
+
+
+
+                            </select>
+                            @*<div class="form-group">
+                <label for="Avatar">Avatar</label>
+                <input type="file" name="userfile" id="Avatar">
+            </div>*@
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                            <button type="button" onclick="AddUsers()" class="btn btn-add">Save</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- users tab -->
+    <div class="tab-pane fade in " id="users">
+        <div class="box-body">
+
+            <div id="ManageUsers_PartialView">
+
+            </div>
+            <!-- Button trigger modal -->
+            <button type="button" class="btn btn-add btn-lg" data-toggle="modal" data-target="#AddUser">
+                Create New User
+            </button>
+        </div>
+</div>
+<!-- /.container -->
+<!-- add user Modal -->
+
+    </div>
+
+<script>
+    $(document).ready(function () {
+        $('#loading-image').hide();
+    });
+</script>
+<script src="~/CustomJs/ManageUser.js"></script>
