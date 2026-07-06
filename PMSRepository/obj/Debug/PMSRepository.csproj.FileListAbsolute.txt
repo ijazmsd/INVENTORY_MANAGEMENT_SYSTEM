@@ -41,3 +41,18 @@ D:\POS_System\PMSRepository\obj\Debug\PMSRepository.csproj.CoreCompileInputs.cac
 D:\POS_System\PMSRepository\obj\Debug\PMSRepository.csproj.CopyComplete
 D:\POS_System\PMSRepository\obj\Debug\PMSRepository.dll
 D:\POS_System\PMSRepository\obj\Debug\PMSRepository.pdb
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\PMSRepository.dll
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\PMSRepository.pdb
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\Newtonsoft.Json.dll
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\System.Web.Mvc.dll
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\System.Web.WebPages.dll
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\System.Web.WebPages.Razor.dll
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\System.Web.Razor.dll
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\Microsoft.Web.Infrastructure.dll
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\System.Web.WebPages.Deployment.dll
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\bin\Debug\Newtonsoft.Json.xml
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\obj\Debug\PMSRepository.csproj.AssemblyReference.cache
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\obj\Debug\PMSRepository.csproj.CoreCompileInputs.cache
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\obj\Debug\PMSRepos.909857F3.Up2Date
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\obj\Debug\PMSRepository.dll
+C:\Users\IJAZ AHMAD\source\repos\INVENTORY_MANAGEMENT_SYSTEM\PMSRepository\obj\Debug\PMSRepository.pdb

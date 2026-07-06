@@ -30,7 +30,7 @@ namespace PMSRepository.Repository
                     cmd.Parameters.AddWithValue("@pexpenseamount", ExpenseAmount);
                     cmd.Parameters.AddWithValue("@pexpenseimage", ExpenseImage);
                     cmd.Parameters.AddWithValue("@pnotes", Notes);
-                    cmd.Parameters.AddWithValue("@status_id", StatusID);
+                    cmd.Parameters.AddWithValue("@status_id", 2);
                     SqlParameter pkid = new SqlParameter("@pFlag", SqlDbType.Int, 100) { Direction = ParameterDirection.Output };
                     SqlParameter pDesc = new SqlParameter("@pFlag_Desc", SqlDbType.VarChar, 100) { Direction = ParameterDirection.Output };
                     cmd.Parameters.Add(pkid);

@@ -93,7 +93,7 @@ function MonthlyGraphDetail() {
                 }).done(function (data) {
                     $response = JSON.parse(data.Response);
                     for (var i = 0; i < $response.length; i++) {
-                        ProductName.push($response[i].ProductName);
+                        ProductName.push($response[i].productName);
                         Total.push(parseInt($response[i].total))
                     }
                     var pieData = {
@@ -118,6 +118,7 @@ function MonthlyGraphDetail() {
                             }
                         ]
                     };
+                   
                     Chart.defaults.global.legend.display = false;
                     var ctx2 = document.getElementById("chart-area2").getContext("2d");
                     window.myPie = new Chart(ctx2, {

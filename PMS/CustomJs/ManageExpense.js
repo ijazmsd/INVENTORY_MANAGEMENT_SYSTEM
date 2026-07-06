@@ -66,7 +66,7 @@ function InsertUpdateExpense() {
             data: JSON.stringify({
             }),
             type: "POST",
-            //data: data,
+            data: data,
             contentType: false,
             processData: false
         }).done(function (data) {

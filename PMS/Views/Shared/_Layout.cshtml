@@ -53,15 +53,15 @@
                             <ul class="dropdown-menu">
                                 <li class="flat-box"><a href="@Url.Action("Index", "ManageCategory")"><i class="fa fa-archive"></i> Category</a></li>
                                 <li class="flat-box"><a href="@Url.Action("Index", "ManageCompanies")"><i class="fa fa-usd"></i> Manage Company</a></li>
-                                @*<li class="flat-box"><a href="@Url.Action("Index", "ManageExpenseHead")"><i class="fa fa-usd"></i> Expense Head</a></li>
-                                    <li class="flat-box"><a href="@Url.Action("Index", "ManageExpenseName")"><i class="fa fa-archive"></i> Expense Name</a></li>*@
+                                <li class="flat-box"><a href="@Url.Action("index", "manageexpensehead")"><i class="fa fa-usd"></i> expense head</a></li>
+                                <li class="flat-box"><a href="@Url.Action("index", "manageexpensename")"><i class="fa fa-archive"></i> expense name</a></li>
                             </ul>
                         </li>
                         <li class="flat-box"><a href="@Url.Action("Index", "ManagePurchase")"><i class="fa fa-credit-card"></i> Purchase</a></li>
 
                         <li class="flat-box"><a href="@Url.Action("Index", "ManageReport")"><i class="fa fa-line-chart"></i> Reports</a></li>
                         <li class="flat-box"><a href="@Url.Action("Index", "ManageSale")"><i class="fa fa-ticket"></i> Sales</a></li>
-                        @*<li class="flat-box"><a href="@Url.Action("Index", "ManageExpense")"><i class="fa fa-usd"></i> Expense</a></li>*@
+                        <li class="flat-box"><a href="@Url.Action("Index", "ManageExpense")"><i class="fa fa-usd"></i> Expense</a></li>
                     }
                     @if (@MyRoleMenu.Contains("2"))
                     {
