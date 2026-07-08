@@ -1,0 +1,30 @@
+﻿@model List<PMSRepository.Models.ManageSaleDetail>
+
+<table class="table table-bordered" id="TableSaleReturnCart">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Sale Price</th>
+            <th>Quantity</th>
+            <th>Net Total</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Count > 0)
+        {
+            foreach (var item in Model)
+            {
+                <tr class="SaleReturnDetailRow" data-productid="@item.ProductID" data-SalePrice="@item.Price">
+                    <td>@item.SaleItem</td>
+                    <td>@item.Price</td>
+                    <td><input class="form-control qty" value="@item.Quantity" /></td>
+                    <td class="NetTotal">@item.NetTotal</td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr class="odd removerow"><td colspan="4"> No data available in table</td></tr>
+        }
+    </tbody>
+</table>

@@ -138,6 +138,7 @@
     <Compile Include="Controllers\ManagePurchaseController.cs" />
     <Compile Include="Controllers\ManageReportController.cs" />
     <Compile Include="Controllers\ManageSaleController.cs" />
+    <Compile Include="Controllers\ManageSaleReturnController.cs" />
     <Compile Include="Controllers\ManageSupplierController.cs" />
     <Compile Include="Controllers\ManageUserController.cs" />
     <Compile Include="Filters\CustomAuthorize.cs" />
@@ -195,6 +196,7 @@
     <Content Include="CustomJs\ManagePurchase.js" />
     <Content Include="CustomJs\ManageReport.js" />
     <Content Include="CustomJs\ManageSale.js" />
+    <Content Include="CustomJs\ManageSaleReturn.js" />
     <Content Include="CustomJs\ManageSupplier.js" />
     <Content Include="CustomJs\ManageProduct.js" />
     <Content Include="CustomJs\ManageUser.js" />
@@ -261,6 +263,8 @@
     <Content Include="Views\ManagePOS\TodaySaleDetail_PartialView.cshtml" />
     <Content Include="Views\ManagePOS\AllSaleDetail_PartialView.cshtml" />
     <Content Include="Views\ManagePurchase\StockinformationDetail_PartialView.cshtml" />
+    <Content Include="Views\ManageSaleReturn\SaleDetail_PartialView.cshtml" />
+    <Content Include="Views\ManageSaleReturn\Index.cshtml" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
