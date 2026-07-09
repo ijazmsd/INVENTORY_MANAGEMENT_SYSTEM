@@ -76,6 +76,7 @@
     <Compile Include="Models\ManageReports.cs" />
     <Compile Include="Models\ManageSale.cs" />
     <Compile Include="Models\ManageSaleDetail.cs" />
+    <Compile Include="Models\ManageSaleReturn.cs" />
     <Compile Include="Models\ManageSupplier.cs" />
     <Compile Include="Models\ManageUsers.cs" />
     <Compile Include="Models\Product.cs" />
@@ -84,6 +85,7 @@
     <Compile Include="Models\PurchaseReturnDetail.cs" />
     <Compile Include="Models\SaleReturn.cs" />
     <Compile Include="Models\SaleReturnDetail.cs" />
+    <Compile Include="Models\SaleReturnDetailDataTable.cs" />
     <Compile Include="Models\StockAdjustment.cs" />
     <Compile Include="Models\StockAdjustmentDetail.cs" />
     <Compile Include="Models\StockLedger.cs" />

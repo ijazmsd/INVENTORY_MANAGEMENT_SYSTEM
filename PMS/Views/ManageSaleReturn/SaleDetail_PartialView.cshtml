@@ -1,11 +1,11 @@
 ﻿@model List<PMSRepository.Models.ManageSaleDetail>
-
 <table class="table table-bordered" id="TableSaleReturnCart">
     <thead>
         <tr>
             <th>Product</th>
+            <th>Sold Qty</th>
             <th>Sale Price</th>
-            <th>Quantity</th>
+            <th>Return Qty</th>
             <th>Net Total</th>
         </tr>
     </thead>
@@ -14,17 +14,24 @@
         {
             foreach (var item in Model)
             {
-                <tr class="SaleReturnDetailRow" data-productid="@item.ProductID" data-SalePrice="@item.Price">
+                <tr class="SaleReturnDetailRow"
+                    data-saledetailid="@item.SaleDetailId"
+                    data-productid="@item.ProductID"
+                    data-saleprice="@item.Price"
+                    data-maxqty="@item.Quantity">
                     <td>@item.SaleItem</td>
-                    <td>@item.Price</td>
-                    <td><input class="form-control qty" value="@item.Quantity" /></td>
-                    <td class="NetTotal">@item.NetTotal</td>
+                    <td class="text-center">@item.Quantity</td>
+                    <td class="text-right">@item.Price</td>
+                    <td>
+                        <input type="number" class="form-control qty" value="0" min="0" max="@item.Quantity" step="1" />
+                    </td>
+                    <td class="text-right NetTotal">0.00</td>
                 </tr>
             }
         }
         else
         {
-            <tr class="odd removerow"><td colspan="4"> No data available in table</td></tr>
+            <tr class="odd removerow"><td colspan="5">No data available in table</td></tr>
         }
     </tbody>
 </table>

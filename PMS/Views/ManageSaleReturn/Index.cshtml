@@ -2,37 +2,42 @@
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
 <div class="container">
-<!-- Button trigger modal -->
-<div class="content">
-    <h3>Sale Return</h3>
+    <div class="content">
+        <h3>Sale Return</h3>
+        <div class="row">
+            <div class="col-md-4">
+                <label>Sale</label>
+                <select id="ddlSale" class="form-control js-select-options"></select>
+            </div>
+            <div class="col-md-4">
+                <label>Customer</label>
+                <select id="ddlCustomer" class="form-control js-select-options"></select>
+            </div>
+            <div class="col-md-4">
+                <label>Return ID</label>
+                <input id="txtSaleReturnId" type="text" class="form-control" value="0" readonly />
+            </div>
+        </div>
+        <hr />
+        <div id="loading-image" style="display:none;">Loading...</div>
+        <div id="SaleDetail_PartialView"></div>
 
-    <div class="row">
-        <div class="col-md-4">
-            <label>Sale</label>
-            <select id="ddlSale" class="form-control js-select-options"></select>
+        <div class="row" style="margin-top:10px;">
+            <div class="col-md-8">
+                <label>Remarks</label>
+                <textarea id="txtRemarks" class="form-control" rows="2" placeholder="Reason for return"></textarea>
+            </div>
+            <div class="col-md-4 text-right">
+                <h4>SubTotal: <span id="lblSubTotal">0.00</span></h4>
+                <h4>Total Return: <span id="lblTotal">0.00</span></h4>
+            </div>
         </div>
-        <div class="col-md-4">
-            <label>Customer</label>
-            <select id="ddlCustomer" class="form-control js-select-options"></select>
-        </div>
-        <div class="col-md-4">
-            <label>Return ID</label>
-            <input id="txtSaleReturnId" type="text" class="form-control" value="0" />
+
+        <div class="mt-3">
+            <button id="btnCreateReturn" class="btn btn-primary" disabled>Create Return</button>
         </div>
     </div>
-
-    <hr />
-
-    <div id="SaleDetail_PartialView"></div>
-
-    <div class="mt-3">
-        <button id="btnCreateReturn" class="btn btn-primary">Create Return</button>
-    </div>
 </div>
-</div>
-<!-- /.container -->
-
-
 @section Scripts {
     <script src="~/CustomJs/ManageSaleReturn.js"></script>
 }
